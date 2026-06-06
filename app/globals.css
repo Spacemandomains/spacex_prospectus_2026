@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a3a;
+}
+
+/* Markdown prose styles */
+.prose-spacex h1,
+.prose-spacex h2,
+.prose-spacex h3 {
+  color: #e0e0e0;
+  font-weight: 600;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+}
+
+.prose-spacex p {
+  margin-bottom: 0.75em;
+  line-height: 1.7;
+}
+
+.prose-spacex ul,
+.prose-spacex ol {
+  padding-left: 1.5em;
+  margin-bottom: 0.75em;
+}
+
+.prose-spacex li {
+  margin-bottom: 0.25em;
+}
+
+.prose-spacex strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.prose-spacex code {
+  background: #1a1a1a;
+  padding: 0.1em 0.4em;
+  border-radius: 3px;
+  font-size: 0.875em;
+  color: #7dd3fc;
+}
+
+.prose-spacex table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1em;
+  font-size: 0.875em;
+}
+
+.prose-spacex th {
+  background: #1a1a1a;
+  padding: 0.5em 0.75em;
+  text-align: left;
+  border: 1px solid #2a2a2a;
+  color: #e0e0e0;
+  font-weight: 600;
+}
+
+.prose-spacex td {
+  padding: 0.5em 0.75em;
+  border: 1px solid #2a2a2a;
+  color: #b0b0b0;
+}
+
+.prose-spacex tr:nth-child(even) td {
+  background: #111111;
+}
